@@ -48,13 +48,6 @@ Update the `DATA_DIR` variable in `train.py` if needed, then run:
 python train.py
 ```
 
-The script runs five experiment suites—frequency-band evaluation, optimizer
-comparison (`adam`, `adamax`, `nadam`, `rmsprop`), component ablation
-(`msaf_only`, `mamba_only`, `msaf_mamba`), Transformer vs. Mamba baseline, and
-the final `msaf_mamba` model—and writes checkpoints, training curves, confusion
-matrices, CSV/TXT reports, and `split_manifest_used.csv` into `outputs/`
-(`models/`, `plots/`, `reports/`, `splits/`).
-
 ## Citation
 If you use this code, please cite the associated paper (citation
 details to be added upon publication).

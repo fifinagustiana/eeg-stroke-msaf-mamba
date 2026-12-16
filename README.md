@@ -27,21 +27,14 @@ pip install -r requirements.txt
 > or a compatible prebuilt wheel.
 
 ## Dataset
-This code expects EEG data as 5-second segments (`640` samples × `14` channels
-at `128` Hz: `AF3, F7, F3, FC5, T7, P7, O1, O2, P8, T8, FC6, F4, F8, AF4`)
-stored as numeric CSV files, organized under `DATASET_STROKE/`:
+This code expects EEG data as 5-second segments (640 samples × 14 channels at 128 Hz) stored as numeric CSV files, organized under `DATASET_STROKE/`:
 
 ```text
 DATASET_STROKE/
-├── NoStroke/         # dataLatih_normal_<subject_id>_<segment_id>.csv
-├── MinorStroke/      # dataLatih_minor_<subject_id>_<segment_id>.csv
-└── ModerateStroke/   # dataLatih_moderate_<subject_id>_<segment_id>.csv
+├── NoStroke/
+├── MinorStroke/
+└── ModerateStroke/
 ```
-
-To reproduce the exact subject-wise split (`72/9/9` subjects, `1740/217/218`
-segments), place a `split_manifest.csv` file (`subject,split` columns) in the
-working directory. Otherwise, `train.py` performs an 80/10/10 stratified
-subject-wise split (`SEED = 42`).
 
 The dataset used in this study is not publicly redistributed due to
 patient data privacy and ethical approval terms. It is available from
